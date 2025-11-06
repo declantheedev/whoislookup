@@ -1,0 +1,62 @@
+[
+    {
+        "name": "google.com",
+        "link": "https://google.com",
+        "registrar": "MarkMonitor, Inc.",
+        "created_at": "03/11/2025, 09:35:11"
+    },
+    {
+        "name": "facebook.com",
+        "link": "https://facebook.com",
+        "registrar": "RegistrarSafe, LLC",
+        "created_at": "03/11/2025, 09:35:38"
+    },
+    {
+        "name": "codingbootcamp.thecyberinstructor.com",
+        "link": "https://codingbootcamp.thecyberinstructor.com",
+        "registrar": "NAMECHEAP INC",
+        "created_at": "03/11/2025, 09:36:14"
+    },
+    {
+        "name": "wikepedia.com",
+        "link": "https://wikepedia.com",
+        "registrar": "Epik LLC",
+        "created_at": "03/11/2025, 09:36:24"
+    },
+    {
+        "name": "amazon.com",
+        "link": "https://amazon.com",
+        "registrar": "MarkMonitor, Inc.",
+        "created_at": "03/11/2025, 09:36:33"
+    },
+    {
+        "name": "wikipedia.org",
+        "link": "https://wikipedia.org",
+        "registrar": "MarkMonitor Inc.",
+        "created_at": "03/11/2025, 09:36:45"
+    },
+    {
+        "name": "bbc.co.uk",
+        "link": "https://bbc.co.uk",
+        "registrar": "British Broadcasting Corporation [Tag = BBC]",
+        "created_at": "03/11/2025, 09:36:54"
+    },
+    {
+        "name": "icann.org",
+        "link": "https://icann.org",
+        "registrar": "Unknown",
+        "created_at": "03/11/2025, 09:37:03"
+    },
+    {
+        "name": "example.net",
+        "link": "https://example.net",
+        "registrar": "RESERVED-Internet Assigned Numbers Authority",
+        "created_at": "03/11/2025, 09:37:17"
+    },
+    {
+        "name": "facebook.com",
+        "link": "https://facebook.com",
+        "registrar": "RegistrarSafe, LLC",
+        "created_at": "03/11/2025, 09:37:26"
+    }
+]
